@@ -7,7 +7,7 @@ Project for my analog Electronics Class. Three band equalizer takes in a line le
 ## How it works
 
 <p align="center">
-  <img src=" ./assets/Block%20Diagram.png" alt="Block Diagram" width="90%">
+  <img src="./assets/Block%20Diagram.png" alt="Block Diagram" width="90%">
   <br>
   <em>System block diagram showing signal flow.</em>
 </p>
@@ -41,10 +41,13 @@ All three bands work exactly the same just with different values.
 Each band is effectively an Op amp with adjustable gain and a bypass line for unwanted frequencies.
 In Figure 2 the circuit for the high band amplifier is shown
 
-![Figure2](./assets/Low-Band.png)
+<p align="center">
+  <img src="./assets/Low-Band.png" alt="Figure 2" width="90%">
+  <br>
+  <em>Figure 2: the circuit for the high band amplifier is shown</em>
+</p>
 
 
-Figure 2: the circuit for the high band amplifier is shown
 The core idea is that the capacitor and inductor routes from before the input of the op amp and to the output of the opamp. For the capacitor it allows high frequencies through because it is effectively a short circuit; while for low frequencies, it acts as an open circuit, which forces the signal to take the route through the op amp. The inductor acts very similarly, for high frequencies it acts as an open circuit forcing the circuit to go through the opamp, and for low frequencies acts as a short circuit so the signal bypasses the opamp.  With these in parallel it makes the opamp only affect the band of frequencies that is blocked by both the capacitor and inductor.
 
 
