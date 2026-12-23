@@ -6,7 +6,7 @@ This repository highlights the projects (Personal and School) I worked on during
 
 <p align="center">
   <a href="Projects/three-band-equalizer/">
-    <img src="Projects/three-band-equalizer/assets/Block%20Diagram.png" alt="Three-Band Equalizer Block Diagram" width="75%">
+    <img src="Projects/three-band-equalizer/assets/Circuit.jpg" alt="Three-Band Equalizer Block Diagram" width="75%">
   </a>
 </p>
 
