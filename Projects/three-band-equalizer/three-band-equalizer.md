@@ -7,19 +7,32 @@ Project for my analog Electronics Class. Three band equalizer takes in a line le
 ## How it works
  ![Block Diagram](./assets/Block%20Diagram.png)
  
-Inverter 1: This stage inverts the input so that when it is adjusted by each band filter, the gain can follow that of an inverting op amp. If we used a non inverting configuration it would be impossible to cut the signal, we could only boost the relationship of a non inverting amplifier introducing a constant. 
-					Avo =(Rf / Rin) + 1
+##Inverter 1: 
+
+This stage inverts the input so that when it is adjusted by each band filter, the gain can follow that of an inverting op amp. If we used a non inverting configuration it would be impossible to cut the signal, we could only boost the relationship of a non inverting amplifier introducing a constant. 
+
+					
+Avo = (Rf / Rin) + 1
+
+
 No matter the relationship between Rf and Rin, the plus one ensures that no matter what the output is always greater than the output. If we use an inverting configuration, 
+
+
 Avo = -(Rf / Rin)
+
+
 then the ratio between Rf and Rin would allow for values of the gain to be less than 1. Allowing for the output to be less than the input, which would effectively act as our cut.
 Voltage Buffer: The voltage buffer consists of an op amp with the output tied to the inverting input, and the input voltage going straight into the non inverting input which makes the gain equal to one. This allows for our input signal to be unaffected by any components later down the line.
 Each frequency band stage pulls current even when their gain is exactly one. This signal is naturally already pretty weak, so when each band is loading it, it causes the input voltage to drop. This voltage buffer strengthens the signal so that there isn’t any loading effect on the signal.
 
 
 
-Low, Mid and High Band: All three bands work exactly the same just with different values.
+##Low, Mid and High Band: 
+All three bands work exactly the same just with different values.
 Each band is effectively an Op amp with adjustable gain and a bypass line for unwanted frequencies.
 In Figure 2 the circuit for the high band amplifier is shown
+
+![Figure2](./assets/LowBand.png)
 Figure 2: the circuit for the high band amplifier is shown
 The core idea is that the capacitor and inductor routes from before the input of the op amp and to the output of the opamp. For the capacitor it allows high frequencies through because it is effectively a short circuit; while for low frequencies, it acts as an open circuit, which forces the signal to take the route through the op amp. The inductor acts very similarly, for high frequencies it acts as an open circuit forcing the circuit to go through the opamp, and for low frequencies acts as a short circuit so the signal bypasses the opamp.  With these in parallel it makes the opamp only affect the band of frequencies that is blocked by both the capacitor and inductor.
 The remainder of the op amp circuit acts as any normal inverting configuration. A 100k ohm potentiometer is placed so that from node 1 to node 2 acts as Rin and from node 2 to node 3 acts as Rf, node 2 is then routed to the inverting input of the opamp. Therefore for this use case, the potentiometer is modeled as two resistors. For and after the potentiometer two equal value resistors are placed in order to limit the gain of the op amp. If the potentiometer is turned all the way in a certain direction to make Rf = 100k ohms and Rin = 0, this would theoretically cause the circuit to have infinite gain, causing the signal to clip on the output. The main goal is to make the magnitude of the maximum and minimum gain to be 14 db, therefore the values of the resistors differ for each band due to each IC filter having different impedances.
