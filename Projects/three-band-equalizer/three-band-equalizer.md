@@ -76,25 +76,25 @@ Because the summer inverts the combined signal, this final inverting stage flips
 Matlab was used to graph the calculated frequency response for each band. The following shows the responses for each band, Red being high band, green being mid band, and blue being low band. Dark colors are for max cut and Light colors are for max boost.
 
 <p align="center">
-  <img src="./assets/mlall.png" alt="Figure 3.1: Matlab Generated Frequency Response for all bands" width="90%">
+  <img src="./assets/mlall.jpg" alt="Figure 3.1: Matlab Generated Frequency Response for all bands" width="90%">
   <br>
   <em>Figure 3.1: Matlab Generated Frequency Response for all bands.</em>
 </p>
 
 <p align="center">
-  <img src="./assets/mllow.png" alt="Figure 3.2: Matlab Generated Frequency Response for low band" width="90%">
+  <img src="./assets/mllow.jpg" alt="Figure 3.2: Matlab Generated Frequency Response for low band" width="90%">
   <br>
   <em>Figure 3.2: Matlab Generated Frequency Response for low bands</em>
 </p>
 
 <p align="center">
-  <img src="./assets/mlmid.png" alt="Figure 3.3: Matlab Generated Frequency Response for mid band" width="90%">
+  <img src="./assets/mlmid.jpg" alt="Figure 3.3: Matlab Generated Frequency Response for mid band" width="90%">
   <br>
   <em>Figure 3.3: Matlab Generated Frequency Response for mid bands</em>
 </p>
 
 <p align="center">
-  <img src="./assets/mlhigh.png" alt="Figure 3.4: Matlab Generated Frequency Response for high band" width="90%">
+  <img src="./assets/mlhigh.jpg" alt="Figure 3.4: Matlab Generated Frequency Response for high band" width="90%">
   <br>
   <em>Figure 3.4: Matlab Generated Frequency Response for high bands</em>
 </p>
