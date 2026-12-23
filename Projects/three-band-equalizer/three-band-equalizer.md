@@ -5,8 +5,14 @@ Project for my analog Electronics Class. Three band equalizer takes in a line le
 - LT-Spice, Ossiclisope, Signal Generator, Power Supply, Multi-Meter
 
 ## How it works
- ![Block Diagram](./assets/Block%20Diagram.png)
- 
+
+<p align="center">
+  <img src=" ./assets/Block%20Diagram.png" alt="Block Diagram" width="90%">
+  <br>
+  <em>System block diagram showing signal flow.</em>
+</p>
+
+
 ## Inverter 1: 
 
 This stage inverts the input so that when it is adjusted by each band filter, the gain can follow that of an inverting op amp. If we used a non inverting configuration it would be impossible to cut the signal, we could only boost the relationship of a non inverting amplifier introducing a constant. 
@@ -36,6 +42,8 @@ Each band is effectively an Op amp with adjustable gain and a bypass line for un
 In Figure 2 the circuit for the high band amplifier is shown
 
 ![Figure2](./assets/Low-Band.png)
+
+
 Figure 2: the circuit for the high band amplifier is shown
 The core idea is that the capacitor and inductor routes from before the input of the op amp and to the output of the opamp. For the capacitor it allows high frequencies through because it is effectively a short circuit; while for low frequencies, it acts as an open circuit, which forces the signal to take the route through the op amp. The inductor acts very similarly, for high frequencies it acts as an open circuit forcing the circuit to go through the opamp, and for low frequencies acts as a short circuit so the signal bypasses the opamp.  With these in parallel it makes the opamp only affect the band of frequencies that is blocked by both the capacitor and inductor.
 
