@@ -5,7 +5,7 @@ This repository highlights the projects (Personal and School) I worked on during
 ### Three-Band Analog Equalizer
 
 <p align="center">
-  <a href="Projects/three-band-equalizer/">
+  <a href="Projects/three-band-equalizer/three-band-equalizer.md">
     <img src="Projects/three-band-equalizer/assets/Circuit.jpeg" alt="Three-Band Equalizer Block Diagram" width="75%">
   </a>
 </p>
